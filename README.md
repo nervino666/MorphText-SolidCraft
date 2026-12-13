@@ -35,12 +35,9 @@ Esiste anche la versione per Rhinoceros: [MorphText-Rhinoceros](https://github.c
    Nervino666/MorphText-SolidCraft
    ```
 
-4. La schermata di conferma mostra cosa chiede il plug-in: solo comandi di modellazione e di
-   misura, **nessun accesso a file o rete**. Premi **Install**.
-
-SolidCraft si ricorda da dove viene il plug-in. Quando qui viene pubblicata una nuova versione,
-nella pagina **Plugins** compare l'aggiornamento: lo installi con un clic e confermi di nuovo i
-permessi.
+4. La schermata di conferma mostra cosa chiede il plug-in: comandi di modellazione e di misura,
+   più il gruppo **plugin**, che serve solo al comando *Aggiorna* per installare la nuova
+   versione. Il plug-in **non accede a file né alla rete**. Premi **Install**.
 
 ### Dal file .zip
 
@@ -49,8 +46,21 @@ permessi.
 2. In SolidCraft vai in **Preferences › Plugins › Install plugin...** e scegli il file `.zip`.
 3. Conferma i permessi con **Install**.
 
-Installato così, il plug-in non riceve gli aggiornamenti online: per aggiornarlo scarica il nuovo
-`.zip` e ripeti l'installazione, che sostituisce la versione precedente.
+Anche installato così, il plug-in si aggiorna online con il comando **Aggiorna**, descritto qui sotto.
+
+### Aggiornamento online
+
+Nella scheda **Model**, gruppo **MorphText**, c'è il comando **Aggiorna**:
+
+1. Premi **Aggiorna**: si apre una piccola finestra. In alto compare se su GitHub c'è una versione
+   più recente, per esempio *"Disponibile MorphText 1.5.1 (ora hai la 1.5.0)"*, oppure *"Hai già
+   l'ultima versione"*.
+2. Se c'è una nuova versione, spunta **Installa la nuova versione** e premi **Esegui**.
+3. Chiudi e riapri la finestra di MorphText: ora usi la nuova versione.
+
+È SolidCraft a scaricare il pacchetto dalla pagina Releases di questo progetto; il plug-in gli
+chiede solo di farlo. Il comando c'è dalla versione 1.5.0: chi ha una versione precedente
+installa la 1.5.0 una volta a mano.
 
 ### Disinstallare
 
@@ -94,7 +104,7 @@ parametri.
 | Forma della base | Rettangolo lungo la scritta, rettangolo dritto con i lati paralleli agli assi X e Y, oppure base che segue le lettere. |
 | Spessore base | 0 = nessuna base. |
 | Margine, raggio | Spazio attorno alle lettere e raccordo degli angoli. |
-| Unisci | Lettere e base in un solo solido, pronto per l'STL. |
+| Unisci | Lettere e base in un solo solido, pronto per l'STL. Con tre testi lettere e base restano corpi separati, appena sovrapposti: esportali insieme in un unico STL o 3MF, lo slicer li stampa come un pezzo solo. |
 
 ### Stampa separata e assemblaggio
 
