@@ -11,7 +11,7 @@ La scritta poggia su una base raccordata ed è pronta per la stampa 3D: come sol
 oppure con le lettere separate, da incastrare nella base.
 
 Autore: Nervino666 · Licenza: [Apache 2.0](LICENSE) · Per SolidCraft 0.61 o successivo, Windows.
-Esiste anche la versione per Rhino: [MorphText](https://github.com/Nervino666/MorphText).
+Esiste anche la versione per Rhinoceros: [MorphText-Rhinoceros](https://github.com/Nervino666/MorphText-Rhinoceros).
 
 ![Scritta morphing PROVA / GIOCO](immagini/morphtext-iso.png)
 
@@ -118,6 +118,10 @@ piano.
   sovrapposte, così da quella vista si legge una lettera sola.
 - Con **tre testi** usa parole con lo stesso numero di lettere e un po' di *Ingrossa tratto*: se
   una lettera resta divisa in più pezzi, il riepilogo lo segnala.
+- Con **tre testi** le lettere **strette** (I, J, 1, !) tagliano le lettere delle altre viste nella
+  stessa posizione: per esempio dall'alto una E sopra la I di un'altra parola diventa una lineetta.
+  MorphText lo segnala; usa il font **Courier New**, la cui I ha le grazie larghe, oppure cambia
+  parola.
 
 | Tre testi: SOLE / MARE / LUNA | Vista Superiore: LUNA |
 |---|---|
