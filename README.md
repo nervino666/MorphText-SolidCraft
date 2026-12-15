@@ -53,7 +53,7 @@ Anche installato così, il plug-in si aggiorna online con il comando **Aggiorna*
 Nella scheda **Model**, gruppo **MorphText**, c'è il comando **Aggiorna**:
 
 1. Premi **Aggiorna**: si apre una piccola finestra. In alto compare se su GitHub c'è una versione
-   più recente, per esempio *"Disponibile MorphText 1.5.1 (ora hai la 1.5.0)"*, oppure *"Hai già
+   più recente, per esempio *"Disponibile MorphText 1.5.2 (ora hai la 1.5.1)"*, oppure *"Hai già
    l'ultima versione"*.
 2. Se c'è una nuova versione, spunta **Installa la nuova versione** e premi **Esegui**.
 3. Chiudi e riapri la finestra di MorphText: ora usi la nuova versione.
@@ -75,7 +75,7 @@ parametri.
 
 1. Scrivi **Testo 1** e **Testo 2**, e se vuoi il **Testo 3**.
 2. Scegli font e misure. Con la casella **Preview** il modello si aggiorna mentre cambi i valori.
-3. Premi **Esegui**.
+3. Premi **Esegui**. Durante il calcolo la finestra di avanzamento mostra la fase e la **percentuale**, per esempio "Lettera 3 di 5 - 42%".
 4. Controlla il risultato dalle viste **Front**, **Right** e **Top**, poi esporta in **STL** o
    **3MF** per la stampa.
 
